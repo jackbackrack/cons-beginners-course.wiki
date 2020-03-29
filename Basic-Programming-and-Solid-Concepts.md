@@ -9,8 +9,8 @@
 * symbols       -- bound to some value
 * primitives    -- do some action on object
 * calls         -- invoke primitive on object
-  * dot          -- `a.b`  == do b on a
-  * straight     -- `b(a)` == do b on a
+  * dot          -- `square.translate(1)`  == do b on a
+  * straight     -- `square(1, 2)` == do b on a
 
 # 3d basics
 
