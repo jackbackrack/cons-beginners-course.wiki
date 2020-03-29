@@ -1,4 +1,4 @@
-# programming basics
+# Programming Basics
 
 * words and syntax
   * letters form words
@@ -9,8 +9,8 @@
 * symbols       -- bound to some value
 * primitives    -- do some action on object
 * calls         -- invoke primitive on object
-  * dot          -- a.b  == do b on a
-  * straight     -- b(a) == do b on a
+  * dot          -- `a.b`  == do b on a
+  * straight     -- `b(a)` == do b on a
 
 # 3d basics
 
@@ -25,7 +25,7 @@
     * rectangle   -- width x height
     * circle      -- diameter
   * 3d
-    * cuboid      -- width x height x depth
+    * cuboid      -- width x height x depth xyz
     * cylinder    -- diameter x height
 * transformations
   * translation  -- move by vector
@@ -35,3 +35,36 @@
   * union       
   * intersection
   * subtraction
+
+# OpenJSCad
+
+* [openjscad](www.openjscad.org)
+* `function main () { ... }`
+* edit body
+* hit shift-return to evaluate
+* use mouse to spin and zoom
+
+# Examples
+
+* basic shapes
+* transformations
+* operations
+
+# Expressions
+
+* variables -- hold values and can be reassigned
+  * define -- `var x`
+  * assign -- `x = 10`
+  * define + assign -- `var x = 10`
+
+# Functions
+
+* define with `function name (parameters ...) { body ... }`
+* call with `name(arguments ...)`
+
+# Homework
+
+* board of dimensions 8x x 16y x 4h
+* box of dimensions 8x x 16y x 4h x 1t
+* board with screw holes of diameter 1 removed at corners 2 from corner
+* something of your own creation
