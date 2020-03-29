@@ -64,7 +64,12 @@
 
 # Homework
 
-* board of dimensions 8x x 16y x 4h
-* box of dimensions 8x x 16y x 4h x 1t
+* save your work with copy / paste into file
+* board of dimensions 8x x 16y x 4z
+* box of dimensions 8x x 8y x 8z x 2t where t = thickness
+  * using difference
+  * using 6 pieces
+* box of dimensions 8x x 16y x 4z x 1t where t = thickness
 * board with screw holes of diameter 1 removed at corners 2 from corner
+  * using cylinder
 * something of your own creation
