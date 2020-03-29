@@ -3,14 +3,15 @@
 * words and syntax
   * letters form words
   * words form basic forms
-* values
+* values  -- nouns of language
   * literals     -- numbers
   * objects      -- shapes
-* symbols       -- bound to some value
+* variables     -- bound to some value
 * primitives    -- do some action on object
+  * verbs of language
 * calls         -- invoke primitive on object
-  * dot          -- `square.translate(1)`  == do b on a
-  * straight     -- `square(1, 2)` == do b on a
+  * dot          -- `square.translate(1)`  == do translate on square
+  * straight     -- `square(1)` == construct square of size a
 
 # 3d basics
 
