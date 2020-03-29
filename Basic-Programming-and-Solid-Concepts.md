@@ -17,24 +17,26 @@
 * axes          -- one of xyz
 * coordinates   -- all axes
 * points        -- place in space
+  * `[x y z]`
 * dimensions    -- sizes of xyz
   * 2d vs 3d
 * vector        -- direction and magnitude
+  * from `[0, 0, 0]`
 * basic shapes
   * 2d
     * rectangle   -- width x height
     * circle      -- diameter
   * 3d
-    * cuboid      -- width x height x depth xyz
+    * cube        -- width x height x depth xyz
     * cylinder    -- diameter x height
 * transformations
-  * translation  -- move by vector
-  * scaling      -- magnify either uniformly or by dimensions
-  * rotation     -- around an axis
+  * translate  -- move by vector
+  * scale      -- magnify either uniformly or by dimensions
+  * rotate     -- around an axis
 * basic operations
   * union       
   * intersection
-  * subtraction
+  * difference
 
 # OpenJSCad
 
@@ -48,7 +50,7 @@
 
 * basic shapes
 * transformations
-* operations
+* set operations
 
 # Expressions
 
