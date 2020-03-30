@@ -32,6 +32,7 @@
     * circle      -- diameter
   * 3d
     * cube        -- width x height x depth -- xyz
+    * sphere      -- diameter
     * cylinder    -- diameter x height -- xz
 * transformations
   * translate  -- move by vector
