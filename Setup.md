@@ -1,6 +1,8 @@
 # [OpenJSCode](https://openjscode.org)
 
-* open page
+* Open URL
+* Look around
+* Close code panel on right side
 
 # [Visual Studio](https://code.visualstudio.com) -- 
 
