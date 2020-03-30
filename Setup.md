@@ -4,7 +4,7 @@
 * Look around
 * Close code panel on right side
 
-# [Visual Studio](https://code.visualstudio.com) -- 
+# [Visual Studio](https://code.visualstudio.com)
 
 * download visual studio
 * install on your computer
