@@ -2,10 +2,12 @@
 
 * words and syntax
   * letters form words
-  * words form basic forms
+  * words form basic forms like expressions and statements
 * values  -- nouns of language
-  * literals     -- numbers
-  * objects      -- shapes
+  * numbers -- `1` and `1.5` 
+  * booleans -- `true` and `false`
+  * vectors -- `[1, 2, 3]`
+  * objects -- `{size: 1, center: true}`
 * variables     -- bound to some value
 * primitives    -- do some action on object
   * verbs of language
@@ -23,29 +25,37 @@
   * 2d vs 3d
 * vector        -- direction and magnitude
   * from `[0, 0, 0]`
+  * magnitude is length
 * basic shapes
   * 2d
     * rectangle   -- width x height
     * circle      -- diameter
   * 3d
-    * cube        -- width x height x depth xyz
-    * cylinder    -- diameter x height
+    * cube        -- width x height x depth -- xyz
+    * cylinder    -- diameter x height -- xz
 * transformations
   * translate  -- move by vector
   * scale      -- magnify either uniformly or by dimensions
   * rotate     -- around an axis
 * basic operations
-  * union       
-  * intersection
-  * difference
+  * union        -- like adding
+  * intersection -- in both shapes
+  * difference   -- like subtracting or removing
 
 # OpenJSCad
 
 * [openjscad](www.openjscad.org)
-* `function main () { ... }`
-* edit body
-* hit shift-return to evaluate
-* use mouse to spin and zoom
+* setup
+  * view in center
+  * code on right -- `function main () { body ... }`
+  * docs on left
+* body is 
+  * series of statements separated by semicolons
+  * last statement is return expression;
+* to code and visualize
+  * edit body
+  * hit shift-return to evaluate
+  * use mouse to spin and zoom
 
 # Examples
 
@@ -71,7 +81,8 @@
 * board of dimensions 8x x 16y x 4z
 * box of dimensions 8x x 8y x 8z x 2t where t = thickness
   * using difference
-  * using 6 pieces
+  * using 6 different pieces
+  * using one piece transformed six ways
 * box of dimensions 8x x 16y x 4z x 1t where t = thickness
 * board with screw holes of diameter 1 removed at corners 2 from corner
   * using cylinder
