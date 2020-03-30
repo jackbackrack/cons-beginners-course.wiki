@@ -7,24 +7,24 @@ syntax
 expressions
 * literals -- numbers and booleans and strings and characters
 * variables -- with identifiers
-* operators -- `/ * - +`
+* operators -- `/ * - +` -- like usual math
 * function calls -- `f(a)`
 * parentheses -- `(1 + 2) * 7`
 
 types
-* numbers
-* booleans
-* characters
-* strings
-* objects with properties
+* numbers -- `1` or `1.5`
+* booleans -- `true` or `false`
+* characters -- `'a'`
+* strings -- `"abc"`
+* objects with properties -- `{size: 5, center: true}`
 
 statements
-* variable declarations
-* assignments
-* return
+* variable declarations -- `var x = 1`
+* assignments -- `x = 2`
+* return -- `return x`
 
 code blocks
-* statements in curly braces
+* statements in curly braces -- `{ var x = 1; return x; }`
 
 comments
 * deactivates code `//`
