@@ -77,7 +77,7 @@
 
 # Homework
 
-* save your work with copy / paste into file
+* create a file for each item using VSCode and save
 * board of dimensions 8x x 16y x 4z
 * box of dimensions 8x x 8y x 8z x 2t where t = thickness
   * using difference
