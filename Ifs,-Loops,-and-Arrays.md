@@ -1,0 +1,66 @@
+syntax
+* any character
+* whitespace not important
+* reserve words like `for`
+* identifiers -- case sensitive
+
+expressions
+* literals -- numbers and booleans and strings and characters
+* variables -- with identifiers
+* operators -- `/ * - +`
+* function calls -- `f(a)`
+* parentheses -- `(1 + 2) * 7`
+
+types
+* numbers
+* booleans
+* characters
+* strings
+* objects with properties
+
+statements
+* variable declarations
+* assignments
+* return
+
+code blocks
+* statements in curly braces
+
+comments
+* deactivates code `//`
+* allows you to put notes in your code
+* `/* ... */`
+
+functions
+* name of function
+* parameters
+* code block
+* return to exit with value
+* main is one
+
+conditionals
+* booleans are `true` or `false`
+* relations are `<` or `==` or `>`
+  * return `true` or `false`
+* conditions are things that are booleans
+* if -- `if (condition) { ... }`
+* else -- `if (condition) { ... } else { ... }`
+* else if -- `if (condition) { ... } else if (condition) { ... }`
+
+loops
+* while -- `while (condition) { ... }`
+* for -- `for (var i = 0; i < n; i = i + 1) { ... }`
+  * in body `i` is bound to its value `0, 1, ..., n - 1`
+* break -- to prematurely exit code
+
+arrays
+* `[]` -- `var a = []`
+* `[n m]` -- `var a = [n, m]`
+* push -- `a.push(o)`
+* union -- `union(a)`
+
+# homework
+
+* redo holes with `for` loop and `array`
+* write a conditional to do something different for a particular value
+* make your own fun art with loops
