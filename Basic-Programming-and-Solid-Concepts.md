@@ -52,10 +52,11 @@
 * body is 
   * series of statements separated by semicolons
   * last statement is return expression;
-* to code and visualize
+* to code and visualize in browser
   * edit body
   * hit shift-return to evaluate
   * use mouse to spin and zoom
+* using VSCode use files and drag to bottom left corner of OpenJSCad page
 
 # Examples
 
