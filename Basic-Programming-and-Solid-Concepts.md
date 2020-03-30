@@ -15,7 +15,7 @@
   * dot          -- `square.translate(1)`  == do translate on square
   * straight     -- `square(1)` == construct square of size a
 
-# 3d basics
+# 3D Basics
 
 * axes          -- one of xyz
 * coordinates   -- all axes
