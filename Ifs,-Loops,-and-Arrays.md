@@ -1,37 +1,37 @@
-syntax
+## syntax
 * any character
 * whitespace not important
 * reserve words like `for`
 * identifiers -- case sensitive
 
-expressions
+## expressions
 * literals -- numbers and booleans and strings and characters
 * variables -- with identifiers
 * operators -- `/ * - +` -- like usual math
 * function calls -- `f(a)`
 * parentheses -- `(1 + 2) * 7`
 
-types
+## types
 * numbers -- `1` or `1.5`
 * booleans -- `true` or `false`
 * characters -- `'a'`
 * strings -- `"abc"`
 * objects with properties -- `{size: 5, center: true}`
 
-statements
+## statements
 * variable declarations -- `var x = 1`
 * assignments -- `x = 2`
 * return -- `return x`
 
-code blocks
+## code blocks
 * statements in curly braces -- `{ var x = 1; return x; }`
 
-comments
+## comments
 * deactivates code `//`
 * allows you to put notes in your code
 * `/* ... */`
 
-functions
+## functions
 * name of function
 * parameters
 * code block
@@ -117,7 +117,8 @@ while (x <= 1) {
   x = x + 2;
 }
 ```
-arrays
+
+## arrays
 * `[]` -- `var a = []`
 * `[n m]` -- `var a = [n, m]`
 * push -- `a.push(o)`
