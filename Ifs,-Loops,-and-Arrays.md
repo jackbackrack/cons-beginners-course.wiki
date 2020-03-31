@@ -56,6 +56,7 @@ define function main () {
 * booleans are `true` or `false`
 * relations are `<` or `==` or `>`
   * return `true` or `false`
+* logical combiners like `and` and `or` and `not`
 * conditions are things that are booleans
 * if -- `if (condition) { ... }`
 * else -- `if (condition) { ... } else { ... }`
