@@ -61,6 +61,7 @@ arrays
 
 # homework
 
-* redo holes with `for` loop and `array`
-* write a conditional to do something different for a particular value
+* write loop to create multiple shapes using `for` loop and `array`
+* write a conditional to do something different for a particular value in loop
+* redo holes with nested `for` loop and `array`
 * make your own fun art with loops
