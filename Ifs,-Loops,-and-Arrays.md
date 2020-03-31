@@ -39,19 +39,20 @@
 * main is one
 
 ```
-Define function main () {
-  Var i = 2;
-  If (i == 1) {
+define function main () {
+  var i = 2;
+  if (i == 1) {
     g();
   } else if (i == 2) {
     f();
   } else {
     h();
   }
-  Return true;
+  return true;
 }
 ```
-conditionals
+
+## conditionals
 * booleans are `true` or `false`
 * relations are `<` or `==` or `>`
   * return `true` or `false`
@@ -60,7 +61,7 @@ conditionals
 * else -- `if (condition) { ... } else { ... }`
 * else if -- `if (condition) { ... } else if (condition) { ... }`
 
-loops
+## loops
 * while -- `while (condition) { ... }`
 * for -- `for (var i = 0; i < n; i = i + 1) { ... }`
   * in body `i` is bound to its value `0, 1, ..., n - 1`
