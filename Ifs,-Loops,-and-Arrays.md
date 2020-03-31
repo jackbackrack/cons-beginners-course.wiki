@@ -38,6 +38,19 @@ functions
 * return to exit with value
 * main is one
 
+```
+Define function main () {
+  Var i = 2;
+  If (i == 1) {
+    g();
+  } else if (i == 2) {
+    f();
+  } else {
+    h();
+  }
+  Return true;
+}
+```
 conditionals
 * booleans are `true` or `false`
 * relations are `<` or `==` or `>`
@@ -53,11 +66,71 @@ loops
   * in body `i` is bound to its value `0, 1, ..., n - 1`
 * break -- to prematurely exit code
 
+```
+for (var i = 0; i < n; i = i + 1) {
+  pushUp();
+}
+```
+
+```
+Var i = 0;
+If (i < 10) {
+pushUp();
+I = i + 1;
+pushUp();
+I = i + 1;
+```
+```
+For (var x = -1; x <= 1; x = x + 2) {
+  screw-at(x);
+}
+
+screw-at(-1);
+screw-at(1);
+
+for (var x = -1; x <= 1; x = x + 2) {
+  for (var y = -1; y <= 1; y = y + 2) {
+    screw-at(x, y);
+  }
+}
+
+screw-at(-1,-1);
+screw-at(-1,1);
+screw-at(1,-1);
+screw-at(1,1);
+
+[-1,1] x [-1,1]
+```
+
+```
+for (var x = -1; x <= 1; x = x + 2) {
+  screws-at(x);
+}
+```
+
+is same as
+
+```
+var x = -1;
+while (x <= 1) {
+  screws-at(x);
+  x = x + 2;
+}
+```
 arrays
 * `[]` -- `var a = []`
 * `[n m]` -- `var a = [n, m]`
 * push -- `a.push(o)`
 * union -- `union(a)`
+
+```
+var screw = cylinder(...);
+var screws = [];
+for (var x = -1; x <= 1; x = x + 2) {
+  screws.push(screw.translate([x,0,0]));
+}
+return union(screws);
+```
 
 # homework
 
