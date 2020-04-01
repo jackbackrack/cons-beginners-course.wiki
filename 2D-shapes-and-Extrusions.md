@@ -1,13 +1,13 @@
 # 2D Shapes
 
 ## Rectangle
-* size -- `rectangle({ size = [2, 4], center = true})`
-* scale -- `rectangle({ center = true }).scale([2, 4])`
+* size -- `square({ size: [2, 4], center: true})`
+* scale -- `square({ center: true }).scale([2, 4])`
 
 ## Circle
-* radius -- `circle({ r = 5, center = true })`
-* scale -- `circle({ center = true }).scale(5)`
-* facets -- `circle({ fn = 5, center = true }).scale(5)`
+* radius -- `circle({ r: 5, center: true })`
+* scale -- `circle({ center: true }).scale(5)`
+* facets -- `circle({ fn: 5, center: true }).scale(5)`
 
 ## Polygon 
 * points -- `polygon([[0,0],[3,0],[3,3]])`
