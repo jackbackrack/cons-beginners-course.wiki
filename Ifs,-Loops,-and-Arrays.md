@@ -68,41 +68,69 @@ define function main () {
   * in body `i` is bound to its value `0, 1, ..., n - 1`
 * break -- to prematurely exit code
 
+Give me `n` pushups:
+
 ```
 for (var i = 0; i < n; i = i + 1) {
   pushUp();
 }
 ```
 
+which is the same as 
 ```
-Var i = 0;
-If (i < 10) {
-pushUp();
-I = i + 1;
-pushUp();
-I = i + 1;
-```
-```
-For (var x = -1; x <= 1; x = x + 2) {
-  screw-at(x);
+var i = 0;
+if (i < 10) {
+  pushUp();
+  i = i + 1;
+  if (i < 10) {
+    pushUp();
+    i = i + 1;
+    ...
+  }
 }
+```
 
+Say we want to screw at `-1` and `1`:
+
+```
 screw-at(-1);
 screw-at(1);
+```
 
+we could do this with the following for loop:
+
+```
+for (var x = -1; x <= 1; x = x + 2) {
+  screw-at(x);
+}
+```
+
+in order to screw in the corners:
+
+```
+screw-at(-1,-1);
+screw-at(-1,1);
+screw-at(1,-1);
+screw-at(1,1);
+```
+
+we need a nested loop for x and y:
+
+```
 for (var x = -1; x <= 1; x = x + 2) {
   for (var y = -1; y <= 1; y = y + 2) {
     screw-at(x, y);
   }
 }
+```
 
-screw-at(-1,-1);
-screw-at(-1,1);
-screw-at(1,-1);
-screw-at(1,1);
+which is like doing all combinations of x and y as follows:
 
+```
 [-1,1] x [-1,1]
 ```
+
+Now it turns out that for loops like:
 
 ```
 for (var x = -1; x <= 1; x = x + 2) {
@@ -110,7 +138,7 @@ for (var x = -1; x <= 1; x = x + 2) {
 }
 ```
 
-is same as
+are the same as a while loop with extras like this:
 
 ```
 var x = -1;
@@ -126,13 +154,51 @@ while (x <= 1) {
 * push -- `a.push(o)`
 * union -- `union(a)`
 
+Create array of holes:
+
 ```
-var screw = cylinder(...);
-var screws = [];
+var hole = cylinder(...);
+var holes = [];
 for (var x = -1; x <= 1; x = x + 2) {
-  screws.push(screw.translate([x,0,0]));
+  holes.push(hole.translate([x,0,0]));
 }
-return union(screws);
+return union(holes);
+```
+
+Use a more descriptive name for number of shapes:
+
+```
+var n = 3;
+var shapes = [];
+for (var i = 0; i < n; i = i + 1) {
+  shapes.push(cube({size: i + 1, center: true}).translate([i * 2,0,0])); 
+}
+return union(shapes);
+```
+
+Split out x:
+
+```
+var numShapes = 3;
+var shapes = [];
+for (var i = 0; i < numShapes; i = i + 1) {
+  var x = i * 2;
+  shapes.push(cube({size: i + 1, center: true}).translate([x,0,0])); 
+}
+return union(shapes);
+```
+If statement inside loop:
+
+```
+var numShapes = 3;
+var shapes = [];
+for (var i = 0; i < numShapes; i = i + 1) {
+  var x;
+  if (i == 1) { x = i * 2; } else { x = i; }
+  var shape = cube({size: i + 1, center: true}).translate([x,0,0]);
+  shapes.push(shape); 
+}
+return union(shapes);
 ```
 
 # homework
