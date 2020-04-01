@@ -38,7 +38,7 @@
 * return to exit with value
 * main is one
 
-```
+```javascript
 define function main () {
   var i = 2;
   if (i == 1) {
@@ -71,14 +71,15 @@ define function main () {
 
 Give me `n` pushups:
 
-```
+```javascript
 for (var i = 0; i < n; i = i + 1) {
   pushUp();
 }
 ```
 
 which is the same as 
-```
+
+```javascript
 var i = 0;
 if (i < 10) {
   pushUp();
@@ -93,14 +94,14 @@ if (i < 10) {
 
 Say we want to screw at `-1` and `1`:
 
-```
+```javascript
 screw-at(-1);
 screw-at(1);
 ```
 
 we could do this with the following for loop:
 
-```
+```javascript
 for (var x = -1; x <= 1; x = x + 2) {
   screw-at(x);
 }
@@ -108,7 +109,7 @@ for (var x = -1; x <= 1; x = x + 2) {
 
 in order to screw in the corners:
 
-```
+```javascript
 screw-at(-1,-1);
 screw-at(-1,1);
 screw-at(1,-1);
@@ -117,7 +118,7 @@ screw-at(1,1);
 
 we need a nested loop for x and y:
 
-```
+```javascript
 for (var x = -1; x <= 1; x = x + 2) {
   for (var y = -1; y <= 1; y = y + 2) {
     screw-at(x, y);
@@ -127,13 +128,13 @@ for (var x = -1; x <= 1; x = x + 2) {
 
 which is like doing all combinations of x and y as follows:
 
-```
+```javascript
 [-1,1] x [-1,1]
 ```
 
 Now it turns out that for loops like:
 
-```
+```javascript
 for (var x = -1; x <= 1; x = x + 2) {
   screws-at(x);
 }
@@ -141,7 +142,7 @@ for (var x = -1; x <= 1; x = x + 2) {
 
 are the same as a while loop with extras like this:
 
-```
+```javascript
 var x = -1;
 while (x <= 1) {
   screws-at(x);
@@ -157,7 +158,7 @@ while (x <= 1) {
 
 Create array of holes:
 
-```
+```javascript
 var hole = cylinder(...);
 var holes = [];
 for (var x = -1; x <= 1; x = x + 2) {
@@ -168,7 +169,7 @@ return union(holes);
 
 Use a more descriptive name for number of shapes:
 
-```
+```javascript
 var n = 3;
 var shapes = [];
 for (var i = 0; i < n; i = i + 1) {
@@ -179,7 +180,7 @@ return union(shapes);
 
 Split out x:
 
-```
+```javascript
 var numShapes = 3;
 var shapes = [];
 for (var i = 0; i < numShapes; i = i + 1) {
@@ -190,7 +191,7 @@ return union(shapes);
 ```
 If statement inside loop:
 
-```
+```javascript
 var numShapes = 3;
 var shapes = [];
 for (var i = 0; i < numShapes; i = i + 1) {
