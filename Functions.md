@@ -47,7 +47,36 @@ var h = house();
 ```
 ## Local Functions
 
-homework
-* build person functions with torso, arm, leg, head functions
-* write stack-y that takes two shapes and stacks them on top of each other using bounds
+Functions can be written at top level or within other functions:
+
+```javascript
+function house () { return polygon([[-1, -1], [1, -1], [1, 1], [0, 2], [-1, 1]]); }
+function main () { 
+  return house(); 
+}
+```
+
+or
+
+```javascript
+function main () { 
+  function house () { return polygon([[-1, -1], [1, -1], [1, 1], [0, 2], [-1, 1]]); }
+  return house(); 
+}
+```
+
+# homework
+
+* build a human function with torso, arm, leg, head local functions
+* write a container function 
+  * where container is a hollow cube with one side open
+  * takes dimensions and thickness as parameters
+* write stack-y that takes two shapes as parameters 
+  * stacks the shape arguments on top of each other using their bounds
 * rewrite house in terms of stack-y
+  * stack roof over square
+* write a skyscraper function
+  * builds building by stacking containers
+  * where a container is a hollow cuboid open on one end
+  * takes a parameter of number of containers, dimensions and thickness of container
+  * use stack-y and a loop and a variable to incrementally stack containers
