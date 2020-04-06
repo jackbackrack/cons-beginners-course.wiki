@@ -19,10 +19,11 @@ var hi = b[1]
   * block -- code that is executed when called
 
 ```javascript
-main(args ...) { statements ... return value; }
+function main(args ...) { statements ... return value; }
 ```
 * invocation
   * functions are called using function call syntax `f()` or `f(1)`
+  * inside the function parameters are bound to the values given in the call
 
 # examples
 
