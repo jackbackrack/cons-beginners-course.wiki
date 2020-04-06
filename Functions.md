@@ -34,7 +34,9 @@ var h = house();
 ```
 
 ```javascript
-function house (roofHeight) { return polygon([[-1, -1], [1, -1], [1, 1], [0, 1 + roofHeight], [-1, 1]]); }
+function house (roofHeight) { 
+  return polygon([[-1, -1], [1, -1], [1, 1], [0, 1 + roofHeight], [-1, 1]]); 
+}
 var h = house(2);
 ```
 
