@@ -5,7 +5,7 @@
 * it is returned as an array of two points
 
 ```javascript
-getBounds() -> [lo-point, hi-point]
+shape.getBounds() -> [lo-point, hi-point]
 var b = square().getBounds()
 var lo = b[0]
 var hi = b[1]
@@ -30,7 +30,9 @@ function main(args ...) { statements ... return value; }
 we can now write reusable geometry:
 
 ```javascript
-function house () { return polygon([[-1, -1], [1, -1], [1, 1], [0, 2], [-1, 1]]); }
+function house () { 
+  return polygon([[-1, -1], [1, -1], [1, 1], [0, 2], [-1, 1]]); 
+}
 var h = house();
 ```
 
@@ -44,8 +46,12 @@ var h = house(2);
 we can further decompose it and have functions call functions:
 
 ```javascript
-function roof () { return polygon([[-1, -1], [1, -1], [0, 1]]); }
-function house () { return union(square(), roof().translate([0, 2, 0])); }
+function roof () { 
+  return polygon([[-1, -1], [1, -1], [0, 1]]); 
+}
+function house () { 
+  return union(square(), roof().translate([0, 2, 0])); 
+}
 var h = house();
 ```
 ## Local Functions
@@ -53,7 +59,9 @@ var h = house();
 Functions can be written at top level or within other functions:
 
 ```javascript
-function house () { return polygon([[-1, -1], [1, -1], [1, 1], [0, 2], [-1, 1]]); }
+function house () { 
+  return polygon([[-1, -1], [1, -1], [1, 1], [0, 2], [-1, 1]]); 
+}
 function main () { 
   return house(); 
 }
@@ -63,7 +71,9 @@ or
 
 ```javascript
 function main () { 
-  function house () { return polygon([[-1, -1], [1, -1], [1, 1], [0, 2], [-1, 1]]); }
+  function house () { 
+    return polygon([[-1, -1], [1, -1], [1, 1], [0, 2], [-1, 1]]); 
+  }
   return house(); 
 }
 ```
@@ -80,6 +90,5 @@ function main () {
   * stack roof over square
 * write a skyscraper function
   * builds building by stacking containers
-  * where a container is a hollow cuboid open on one end
   * takes a parameter of number of containers, dimensions and thickness of container
   * use stack-y and a loop and a variable to incrementally stack containers
