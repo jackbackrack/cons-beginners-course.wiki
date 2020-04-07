@@ -104,9 +104,9 @@ it would execute in the same as the following code:
 
 ```javascript
 var rootHeight = 1;
-var h = polygon([[-1, -1], [1, -1], [1, 1], [0, 1 + roofHeight], [-1, 1]]);
+var h1 = polygon([[-1, -1], [1, -1], [1, 1], [0, 1 + roofHeight], [-1, 1]]);
 var rootHeight = 2;
-var h = polygon([[-1, -1], [1, -1], [1, 1], [0, 1 + roofHeight], [-1, 1]]);
+var h2 = polygon([[-1, -1], [1, -1], [1, 1], [0, 1 + roofHeight], [-1, 1]]);
 ```
 
 we can further decompose it and have functions call functions:
