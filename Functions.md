@@ -22,6 +22,14 @@ for (var i = 0; i < a.length(); i = i + 1) {
   sum = sum + a[i];
 }
 ```
+which is the same as:
+
+```javascript
+var sum = 0;
+sum = sum + a[0];
+sum = sum + a[1];
+sum = sum + a[2];
+```
 
 # Measurements
 
