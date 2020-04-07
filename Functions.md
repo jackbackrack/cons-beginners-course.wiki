@@ -8,7 +8,9 @@
 
 * previously we showed how arrays can hold elements
 * the length of an array is `a.length()`
-* an array's elements can be accessed by offset `a[0]`
+* an array's elements can be accessed by offset 
+  * `a[0]` accesses the first element
+  * `a[1]` accesses the second element etc
 * its elements are indexed from `0` to `length - 1`
 
 we can sum over all elements of an array using a for loop:
@@ -75,6 +77,12 @@ function house (roofHeight) {
   return polygon([[-1, -1], [1, -1], [1, 1], [0, 1 + roofHeight], [-1, 1]]); 
 }
 var h = house(2);
+```
+which is the same as:
+
+```javascript
+var rootHeight = 2;
+var h = polygon([[-1, -1], [1, -1], [1, 1], [0, 1 + roofHeight], [-1, 1]]); 
 ```
 
 we can further decompose it and have functions call functions:
