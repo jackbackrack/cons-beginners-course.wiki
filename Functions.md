@@ -100,9 +100,6 @@ function main () {
 * build a human function with torso, arm, leg, head local functions
   * first write functions without parameters
   * next write functions with at least one dimension parameter such as length
-* rewrite holes in corners to use measurements to calculate corner positions
-  * take hole diameter as parameter
-  * take offset as parameter which is distance between hole and sides
 * write a container function 
   * where container is a hollow cube with one side open
   * takes dimensions and thickness as parameters
