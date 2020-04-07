@@ -58,6 +58,9 @@ return square({ center: true }).scale([dims.x, dims.y]);
 
 # homework
 
+* rewrite holes in corners to use measurements to calculate corner positions
+  * take hole diameter as parameter
+  * take offset as parameter which is distance between hole and sides
 * write stack-y that takes two shapes as parameters 
   * stacks the shape arguments on top of each other using their bounds
 * rewrite house in terms of stack-y
