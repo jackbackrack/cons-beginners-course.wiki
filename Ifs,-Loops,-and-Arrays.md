@@ -108,9 +108,15 @@ if (i < 10) {
 }
 ```
 
-* for -- `for (var i = 0; i < n; i = i + 1) { ... }`
-  * in body `i` is bound to its value `0, 1, ..., n - 1`
-* break -- to prematurely exit code
+We can write this type of while loop more succinctly using a for loop:
+
+```javascript
+for (var i = 0; i < n; i = i + 1) { 
+  ... 
+}
+```
+
+where in the body `i` is bound to its value `0, 1, ..., n - 1`
 
 Give me `n` pushups using a for loop:
 
@@ -138,10 +144,10 @@ for (var x = -1; x <= 1; x = x + 2) {
 in order to screw in the corners:
 
 ```javascript
-screw-at(-1,-1);
-screw-at(-1,1);
-screw-at(1,-1);
-screw-at(1,1);
+screwAt(-1,-1);
+screwAt(-1,1);
+screwAt(1,-1);
+screwAt(1,1);
 ```
 
 we need a nested loop for x and y:
