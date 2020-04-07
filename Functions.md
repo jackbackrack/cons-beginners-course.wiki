@@ -7,7 +7,7 @@
 # Array and Indexing
 
 * previously we showed how arrays can hold elements
-* the length of an array is `a.length()`
+* the length of an array is `a.length`
 * an array's elements can be accessed by offset 
   * `a[0]` accesses the first element
   * `a[1]` accesses the second element etc
@@ -18,7 +18,7 @@ we can sum over all elements of an array using a for loop:
 ```javascript
 var a = [99, 77, 55];
 var sum = 0;
-for (var i = 0; i < a.length(); i = i + 1) {
+for (var i = 0; i < a.length; i = i + 1) {
   sum = sum + a[i];
 }
 ```
