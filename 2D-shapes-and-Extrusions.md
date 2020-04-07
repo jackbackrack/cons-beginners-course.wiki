@@ -34,4 +34,5 @@
 * extrude the house
 * make a square ring 
 * make a tubular wireframe structure like a table using rectangular extrusion
+  * rectangular extrusion only works with 2D paths so be careful
 
