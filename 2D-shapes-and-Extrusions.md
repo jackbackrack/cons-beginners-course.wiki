@@ -1,5 +1,7 @@
 # 2D Shapes
 
+We can also construct 2D shapes that live in the xy plane and have no z extent.
+
 ## Rectangle
 * size -- `square({ size: [2, 4], center: true})`
 * scale -- `square({ center: true }).scale([2, 4])`
@@ -14,6 +16,8 @@
 * points -- `polygon({ points: [ [0,0],[3,0],[3,3] ] })`
 
 # Extrusion
+
+We can convert 2D shapes into 3D shapes giving them a z dimension with a series of extrusions.
 
 ## Linear -- extrude 2d shape into 3d shape giving it height in z
 * height -- `linear_extrude({ height: 10 }, square())`
