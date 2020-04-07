@@ -86,11 +86,27 @@ function house (roofHeight) {
 }
 var h = house(2);
 ```
-which is the same as:
+which is the same as where the body of house is copied and run with the parameter roofHeight set to 2:
 
 ```javascript
 var rootHeight = 2;
 var h = polygon([[-1, -1], [1, -1], [1, 1], [0, 1 + roofHeight], [-1, 1]]); 
+```
+
+Now if I had two calls to house as follows:
+
+```javascript
+var h1 = house(1);
+var h2 = house(2);
+```
+
+it would execute in the same as the following code:
+
+```javascript
+var rootHeight = 1;
+var h = polygon([[-1, -1], [1, -1], [1, 1], [0, 1 + roofHeight], [-1, 1]]);
+var rootHeight = 2;
+var h = polygon([[-1, -1], [1, -1], [1, 1], [0, 1 + roofHeight], [-1, 1]]);
 ```
 
 we can further decompose it and have functions call functions:
