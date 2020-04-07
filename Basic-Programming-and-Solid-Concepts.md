@@ -1,3 +1,11 @@
+# OpenJSCAD
+
+```javascript
+define function main () {
+  return cube({ center: true }).scale([8, 16, 4]);
+}
+```
+
 # Programming Basics
 
 * words and syntax
@@ -31,17 +39,17 @@
     * rectangle   -- width x height
     * circle      -- diameter
   * 3d
-    * cube        -- width x height x depth -- xyz
-    * sphere      -- diameter
-    * cylinder    -- diameter x height -- xz
+    * cube        -- `cube({ center: true })`
+    * sphere      -- `sphere({ center: true})`
+    * cylinder    -- `cylinder({ r: xy, h: z, center: true })`
 * transformations
-  * translate  -- move by vector
-  * scale      -- magnify either uniformly or by dimensions
-  * rotate     -- around an axis
+  * translate  -- `shape.translate([x, y, z])` -- move by vector
+  * scale      -- `shape.scale(fac)` or `shape.scale([x, y, z])` -- magnify either uniformly or by dimensions
+  * rotate     -- `shape.rotateX(degrees)` -- around an axis
 * basic operations
-  * union        -- like adding
-  * intersection -- in both shapes
-  * difference   -- like subtracting or removing
+  * union        -- `union(shape, ...)` -- like adding
+  * intersection -- `intersection(shape, ...)` -- in both shapes
+  * difference   -- `difference(shape, ...)` -- like subtracting or removing
 
 # OpenJSCad
 
