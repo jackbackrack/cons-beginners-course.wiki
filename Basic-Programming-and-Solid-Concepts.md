@@ -20,8 +20,8 @@ define function main () {
 * primitives    -- do some action on object
   * verbs of language
 * calls         -- invoke primitive on object
-  * dot          -- `square.translate(1)`  == do translate on square
-  * straight     -- `square(1)` == construct square of size a
+  * dot          -- `square.translate([1, 0, 0])`  == do translate on square
+  * straight     -- `square(1)` == construct square of size 1
 
 # 3D Basics
 
