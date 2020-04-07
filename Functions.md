@@ -74,7 +74,7 @@ function main(args ...) { statements ... return value; }
 Suppose we create houses using explicit polygons as follows:
 
 ```javascript
-return polygon([[-1, -1], [1, -1], [1, 1], [0, 2], [-1, 1]]);
+var h = polygon([[-1, -1], [1, -1], [1, 1], [0, 2], [-1, 1]]);
 ```
 
 we can now want write it in a more reusable manner.  We can place the house construction in a function and name it house as follows:
