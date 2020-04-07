@@ -1,7 +1,12 @@
 ## syntax
+```javascript
+define function main () {
+  return cube({ center: true }).scale(8);
+}
+```
 * any character
 * whitespace not important
-* reserve words like `for`
+* reserve words like `function`
 * identifiers -- case sensitive
 
 ## expressions
@@ -36,7 +41,7 @@
 * parameters
 * code block
 * return to exit with value
-* main is one
+* main is a function
 
 ```javascript
 define function main () {
@@ -55,6 +60,8 @@ define function main () {
 ## conditionals
 * booleans are `true` or `false`
 * relations are `<` or `==` or `>` or `<=` or `>=`
+  * `1 == 1` or `1 < 2`
+  * `x < y`
   * return `true` or `false`
 * logical combiners like `and` and `or` and `not`
   * allow you to combine to form larger conditions such as `i < 10 and i > 5`
@@ -63,17 +70,26 @@ define function main () {
 * else -- `if (condition) { ... } else { ... }`
 * else if -- `if (condition) { ... } else if (condition) { ... }`
 
+```javascript
+if (x < 0) {
+  ...
+} else if (x > 0) {
+  ...
+} else {
+  ...
+}
+```
+
 ## loops
 * while -- `while (condition) { ... }`
-* for -- `for (var i = 0; i < n; i = i + 1) { ... }`
-  * in body `i` is bound to its value `0, 1, ..., n - 1`
-* break -- to prematurely exit code
 
-Give me `n` pushups:
+give me `n` pushups:
 
 ```javascript
-for (var i = 0; i < n; i = i + 1) {
+var i = 0;
+while (i < n) {
   pushUp();
+  i = i + 1;
 }
 ```
 
@@ -92,18 +108,30 @@ if (i < 10) {
 }
 ```
 
+* for -- `for (var i = 0; i < n; i = i + 1) { ... }`
+  * in body `i` is bound to its value `0, 1, ..., n - 1`
+* break -- to prematurely exit code
+
+Give me `n` pushups using a for loop:
+
+```javascript
+for (var i = 0; i < n; i = i + 1) {
+  pushUp();
+}
+```
+
 Say we want to screw at `-1` and `1`:
 
 ```javascript
-screw-at(-1);
-screw-at(1);
+screwAt(-1);
+screwAt(1);
 ```
 
 we could do this with the following for loop:
 
 ```javascript
 for (var x = -1; x <= 1; x = x + 2) {
-  screw-at(x);
+  screwAt(x);
 }
 ```
 
@@ -121,7 +149,7 @@ we need a nested loop for x and y:
 ```javascript
 for (var x = -1; x <= 1; x = x + 2) {
   for (var y = -1; y <= 1; y = y + 2) {
-    screw-at(x, y);
+    screwAt(x, y);
   }
 }
 ```
@@ -130,24 +158,6 @@ which is like doing all combinations of x and y as follows:
 
 ```javascript
 [-1,1] x [-1,1]
-```
-
-Now it turns out that for loops like:
-
-```javascript
-for (var x = -1; x <= 1; x = x + 2) {
-  screws-at(x);
-}
-```
-
-are the same as a while loop with extras like this:
-
-```javascript
-var x = -1;
-while (x <= 1) {
-  screws-at(x);
-  x = x + 2;
-}
 ```
 
 ## arrays
@@ -205,7 +215,8 @@ return union(shapes);
 
 # homework
 
-* write loop to create multiple shapes using `for` loop and `array`
-* write a conditional to do something different for a particular value in loop
+* write a loop to create multiple shapes using `for` loop and `array`
+* write a conditional to do something different for the even indices in loop
+  * you can test for even using the remainder function -- `(i % 2) == 0`
 * redo holes with nested `for` loop and `array`
 * make your own fun art with loops
