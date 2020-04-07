@@ -71,7 +71,13 @@ function main(args ...) { statements ... return value; }
 
 # examples
 
-we can now write reusable geometry:
+Suppose we create houses using explicit polygons as follows:
+
+```javascript
+return polygon([[-1, -1], [1, -1], [1, 1], [0, 2], [-1, 1]]);
+```
+
+we can now want write it in a more reusable manner.  We can place the house construction in a function and name it house as follows:
 
 ```javascript
 function house () { 
@@ -79,6 +85,8 @@ function house () {
 }
 var h = house();
 ```
+
+where we split it into a house function and a house call.  Now suppose that we want to make it even more reusable by making the roof height about the square body of the house be a parameter.  We can now add that as a parameter and refer to it inside the house code block:
 
 ```javascript
 function house (roofHeight) { 
