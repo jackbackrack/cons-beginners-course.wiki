@@ -81,9 +81,12 @@ if (x < 0) {
 ```
 
 ## loops
-* while -- `while (condition) { ... }`
 
-give me `n` pushups:
+Loop allow you to execute code repeatedly.  The while form executes a code block while its condition evaluates to true:
+
+* while -- `while (condition) { statement; ... }`
+
+For example, you can do `n` pushups using a while loop as follows:
 
 ```javascript
 var i = 0;
@@ -93,14 +96,15 @@ while (i < n) {
 }
 ```
 
-which is the same as 
+where you have a variable `i` that is checked to see if it is less than `n` and if so the code block is executed along with incrementing `i`.
+This style of loop can be abbreviated with a `for` loop as follows:
 
 ```javascript
 var i = 0;
-if (i < 10) {
+if (i < n) {
   pushUp();
   i = i + 1;
-  if (i < 10) {
+  if (i < n) {
     pushUp();
     i = i + 1;
     ...
