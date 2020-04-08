@@ -33,7 +33,8 @@ sum = sum + a[2];
 
 # Measurements
 
-![bounds of polygon](figs/bounds.jpg)
+<!-- ![bounds of polygon](figs/bounds.jpg) -->
+<img src="figs/bounds.jpg" alt="bounds of polygon">
 
 * we can get the bounds of a shape as the smallest box that fits around it
 * the box is specified by the lowest point and the highest point
