@@ -130,7 +130,7 @@ for (var i = 0; i < n; i = i + 1) {
 }
 ```
 
-Say we want to screw at `-1` and `1`:
+Say we want to place screws at `-1` and `1`:
 
 ```javascript
 var screw = cylinder({ r: 1, h: 4, center: true });
