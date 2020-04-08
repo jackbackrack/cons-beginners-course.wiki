@@ -129,25 +129,26 @@ for (var i = 0; i < n; i = i + 1) {
 Say we want to screw at `-1` and `1`:
 
 ```javascript
-screwAt(-1);
-screwAt(1);
+var screw = cylinder({ r: 1, h: 4, center: true });
+var a = screw.translate([-1, 0, 0]);
+var b = screw.translate([ 1, 0, 0]);
 ```
 
 we could do this with the following for loop:
 
 ```javascript
 for (var x = -1; x <= 1; x = x + 2) {
-  screwAt(x);
+  var s = screw.translate([x, 0, 0]);
 }
 ```
 
 in order to screw in the corners:
 
 ```javascript
-screwAt(-1,-1);
-screwAt(-1,1);
-screwAt(1,-1);
-screwAt(1,1);
+var s00 = screw.translate([-1, -1, 0]);
+var s01 = screw.translate([-1,  1, 0]);
+var s10 = screw.translate([ 1, -1, 0]);
+var s11 = screw.translate([ 1,  1, 0]);
 ```
 
 we need a nested loop for x and y:
@@ -155,7 +156,7 @@ we need a nested loop for x and y:
 ```javascript
 for (var x = -1; x <= 1; x = x + 2) {
   for (var y = -1; y <= 1; y = y + 2) {
-    screwAt(x, y);
+    var s = screw.translate([x, y, 0]);
   }
 }
 ```
