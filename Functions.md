@@ -29,7 +29,11 @@ function house () {
 var h = house();
 ```
 
-where we split it into a house function and a house call.  Now suppose that we want to make it even more reusable by making the roof height about the square body of the house be a parameter.  We can now add that as a parameter and refer to it inside the house code block:
+where we split it into a house function and a house call.  Now suppose that we want to make it even more reusable by making the roof height about the square body of the house be a parameter.  
+
+![house function](figs/house-function.png)
+
+We can now add that as a parameter and refer to it inside the house code block:
 
 ```javascript
 function house (roofHeight) { 
