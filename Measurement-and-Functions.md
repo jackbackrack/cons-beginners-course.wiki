@@ -1,21 +1,4 @@
-# Vector2D and Vector3D
 
-* points in 2D and 3D are represented by Vector2D and Vector3D
-* you can get their positions with `p.x` and `p.y`
-* you subtract one from the other with `p1.minus(p2)`
-
-```javascript
-p1.minus(p2) === Vector2D(p1.x - p2.x, p1.y - p2.y)
-```
-
-# Array and Indexing
-
-* previously we showed how arrays can hold elements
-* the length of an array is `a.length`
-* an array's elements can be accessed by offset 
-  * `a[0]` accesses the first element
-  * `a[1]` accesses the second element etc
-* its elements are indexed from `0` to `length - 1`
 
 we can sum over all elements of an array using a for loop:
 
@@ -27,13 +10,6 @@ for (var i = 0; i < a.length; i = i + 1) {
 }
 ```
 which is the same as:
-
-```javascript
-var sum = 0;
-sum = sum + a[0];
-sum = sum + a[1];
-sum = sum + a[2];
-```
 
 # Measurements
 
