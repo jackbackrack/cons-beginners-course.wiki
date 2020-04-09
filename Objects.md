@@ -17,4 +17,5 @@
 * vectors are objects with coordinate values as fields
   * their fields are `x`, `y`, and `z` for Vector3D
 * vectors can be operated on just like numbers
-  * you can add vectors using `plus` and subtract them using `minus` -- `a.minus(b)`
+  * you can add vectors using `plus` and subtract them 
+  * `minus` -- `a.minus(b)` -- which is the same as `{x: a.x - b.x, y: a.y - a.y}`
