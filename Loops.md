@@ -90,13 +90,7 @@ which is like doing all combinations of x and y as follows:
 [-1,1] x [-1,1]
 ```
 
-## arrays
-* `[]` -- `var a = []`
-* `[n m]` -- `var a = [n, m]`
-* push -- `a.push(o)`
-* union -- `union(a)`
-
-Create array of holes:
+## Create array of holes:
 
 ```javascript
 var hole = cylinder(...);
