@@ -46,8 +46,8 @@ sum = sum + a[2];
 ```javascript
 var s = square({ center: true }).scale(10);
 var b = s.getBounds();
-var lo = b[0]
-var hi = b[1]
+var lo = b[0];
+var hi = b[1];
 ```
 where lo is the point that has the smallest x, y, and z values and hi has the largest values.
 
