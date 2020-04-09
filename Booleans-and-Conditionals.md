@@ -1,0 +1,37 @@
+
+# Booleans
+* booleans are `true` or `false`
+* booleans are used for conditions
+
+# Relations
+* simple operators that return `true` or `false`
+* simplest relations is equal
+  * `1 == 1` or `a == b`
+* more interesting relations are `<` or `>` 
+  * `1 < 2` or `a < b`
+* compound relations are `<=` and `>=`
+  * `1 <= 2` or `a <= b`
+
+# Logical Combiners
+* like `and` and `or` and `not`
+* allow you to combine to form larger boolean expresions
+  * `i < 10 and i > 5`
+
+# If Statements
+* drive conditional execution based on a boolean condition
+* if -- `if (condition) { ... }`
+  * when condition is true execute code block
+* else -- `if (condition) { ... } else { ... }`
+  * else can be used to alternatively execute a code block when condition is false
+* else if -- `if (condition) { ... } else if (condition) { ... }`
+  * can also pick off other cases with `else if`
+
+```javascript
+if (x < 0) {
+  ...
+} else if (x > 0) {
+  ...
+} else {
+  ...
+}
+```
