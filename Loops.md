@@ -137,28 +137,6 @@ for (var i = 0; i < numShapes; i = i + 1) {
 return union(shapes);
 ```
 
-
-
-we can sum over all elements of an array using a for loop:
-
-```javascript
-var a = [99, 77, 55];
-var sum = 0;
-for (var i = 0; i < a.length; i = i + 1) {
-  sum = sum + a[i];
-}
-```
-
-which is the same as:
-
-```javascript
-var sum = 0;
-sum = sum + a[0];
-sum = sum + a[1];
-sum = sum + a[2];
-```
-
-
 # homework
 
 * write a loop to create multiple shapes using `for` loop and `array`
