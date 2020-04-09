@@ -27,10 +27,12 @@ return square({ center: true }).scale([dims.x, dims.y]);
 
 # homework
 
+* write a dims function that computes the dimensions of a given shape
+* write center that can translate a shape so that it is center
 * rewrite holes in corners to use measurements to calculate corner positions
   * take hole diameter as parameter
   * take offset as parameter which is distance between hole and sides
 * write stackZ that takes two shapes as parameters 
   * stacks the shape arguments on top of each other in Z using their bounds
-* rewrite house in terms of stackZ
-  * stack roof over square
+* rewrite 3D house in terms of stackZ
+  * stack a roof over a cube
