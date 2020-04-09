@@ -30,11 +30,7 @@ return square({ center: true }).scale([dims.x, dims.y]);
 * rewrite holes in corners to use measurements to calculate corner positions
   * take hole diameter as parameter
   * take offset as parameter which is distance between hole and sides
-* write stack-y that takes two shapes as parameters 
-  * stacks the shape arguments on top of each other using their bounds
-* rewrite house in terms of stack-y
+* write stackZ that takes two shapes as parameters 
+  * stacks the shape arguments on top of each other in Z using their bounds
+* rewrite house in terms of stackZ
   * stack roof over square
-* write a skyscraper function
-  * builds building by stacking containers
-  * takes a parameter of number of containers, dimensions and thickness of container
-  * use stack-y and a loop and a variable to incrementally stack containers
