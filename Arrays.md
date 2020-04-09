@@ -19,7 +19,7 @@
 # Setting Elements
 * use `a[i] = v` syntax for setting elements where `a` is an Array and `i` is an integer and `v` is a new value
 
-Homework
+# Homework
 * create an array of shapes and union them
 * create an array of two shapes and difference them with explicit array accesses
 * create an array of two shapes and swap them using element setting
