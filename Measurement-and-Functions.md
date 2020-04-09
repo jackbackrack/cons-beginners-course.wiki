@@ -4,6 +4,10 @@
 * you can get their positions with `p.x` and `p.y`
 * you subtract one from the other with `p1.minus(p2)`
 
+```javascript
+p1.minus(p2) === Vector2D(p1.x - p2.x, p1.y - p2.y)
+```
+
 # Array and Indexing
 
 * previously we showed how arrays can hold elements
