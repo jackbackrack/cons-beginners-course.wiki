@@ -17,6 +17,13 @@
 * allow you to combine to form larger boolean expresions
   * `i < 10 and i > 5`
 
+# More complex boolean expressions
+* can combine with other arithmetic expressions
+* could test if you added `j` to `i` will it exceed `n`
+  * `(i + j) > n`
+* can test if number is even by comparing the remainder when divided by two to zero
+  * `(i % 2) == 0`
+
 # If Statements
 * drive conditional execution based on a boolean condition
 * if -- `if (condition) { ... }`
