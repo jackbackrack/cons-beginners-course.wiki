@@ -70,8 +70,6 @@ define function main () {
   * intersection -- `intersection(shape, ...)` -- overlap of both shapes
   * difference   -- `difference(shape, ...)` -- like subtracting or removing
 
-# Expressions
-
 # Homework
 
 * create a file for each item using VSCode and save
