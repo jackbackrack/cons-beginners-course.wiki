@@ -1,12 +1,13 @@
-# Objects
-* objects have properties 
+# Properties and Construction
+* objects have properties that are given at construction time
 * objects can be constructed using curly braces
-  * `{r: 1, h: 2}` constructs an object with `r` property and `h` property equal to `1` and `2` respectively
+  * `{r: 1, h: 2}` constructs an object 
+    * with `r` property and `h` property equal to `1` and `2` respectively
   * they contain keyword value pairs
 * property values can be accessed using `dot` syntax
   * `c.h` accesses the `h` field of the `c` object
 
-# Object Methods
+# Methods
 * objects can have methods defined on them that are actions like functions directed at the objects
   * shapes have the `translate` and `scale` methods
 * you use the dot syntax to apply them
