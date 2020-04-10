@@ -1,4 +1,3 @@
-# Accumulation
 * we have seen how we can accumulate shapes into arrays in a loop
 * we can also use loops to accumulate values into a single number or shape
 
