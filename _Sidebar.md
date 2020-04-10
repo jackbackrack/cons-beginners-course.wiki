@@ -1,4 +1,23 @@
-# Table of Contents
+# Contents
 * [Home][home]
+* [Setup][setup]
+* [Basics][basics]
+* [Booleans][booleans]
+* [Arrays][arrays]
+* [Functions][functions]
+* [Objects][objects]
+* [Measurements][measurements]
+* [Accumulation][accumulation]
+* [Collect][collect]
 
 [home]: https://github.com/jackbackrack/cons-beginners-course/wiki/Home
+[setup]: https://github.com/jackbackrack/cons-beginners-course/wiki/Setup
+[basics]: https://github.com/jackbackrack/cons-beginners-course/wiki/Basic-Programming-and-Solid-Concepts
+[booleans]: https://github.com/jackbackrack/cons-beginners-course/wiki/Booleans-and-Conditionals
+[arrays]: https://github.com/jackbackrack/cons-beginners-course/wiki/Arrays
+[loops]: https://github.com/jackbackrack/cons-beginners-course/wiki/Loops
+[functions]: https://github.com/jackbackrack/cons-beginners-course/wiki/Functions
+[objects]: https://github.com/jackbackrack/cons-beginners-course/wiki/Objects
+[measurements]: https://github.com/jackbackrack/cons-beginners-course/wiki/Measurement-and-Functions
+[accumulation]: https://github.com/jackbackrack/cons-beginners-course/wiki/Accumulation
+[collect]: https://github.com/jackbackrack/cons-beginners-course/wiki/Collect-Images-of-Cool-3D-Shapes
