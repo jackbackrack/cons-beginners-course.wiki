@@ -43,3 +43,14 @@ if (x < 0) {
   ...
 }
 ```
+
+here's a series of `if` and `else if` statements picking off values:
+
+```javascript
+if (x == 0) {
+  ...
+} else if (x == 1) {
+  ...
+} else if (x == -1) {
+  ...
+}
