@@ -9,7 +9,7 @@ hold values and can be reassigned.
 var s = cube({ center: true });
 return s.translate([1, 0, 0]);
 ```
-## Multiple Uses of Variable
+## Multiple Uses of Variables
 
 Variables can be referenced multiple times.  Each time a geometry operation (like a transformation or a set operation) is applied to a shape a new shape is produced with that transformation applied.  Therefore, we can make one prototype object and use it multiple times with different positions.
 
