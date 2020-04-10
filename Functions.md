@@ -1,5 +1,3 @@
-# Functions
-
 * function is specified in terms of its name, parameters, and code block.
   * name -- used for calling it
   * parameters -- used for specifying values
