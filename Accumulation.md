@@ -1,6 +1,8 @@
 * we have seen how we can accumulate shapes into arrays in a loop
 * we can also use loops to accumulate values into a single number or shape
 
+# Summing
+
 for instance if you want to sum over all elements of an array using a for loop:
 
 ```javascript
@@ -21,6 +23,42 @@ sum = sum + a[2];
 ```
 
 which results in `99 + 77 + 55`
+
+## Accumulating into a Shape
+
+Suppose we only have a union that takes two arguments.  We can build a union that takes an array of shapes by repeatedly calling the binary union function.  For example:
+
+```javascript
+var a = [cube(4), sphere(5), cylinder({r: 3, h: 6])];
+var shape = a[0];
+for (var i = 0; i < a.length; i = i + 1) {
+  shape = union(shape, a[i]);
+}
+```
+
+which is the same as:
+
+```javascript
+var shape = a[0];
+shape = union(shape, a[1]);
+shape = union(shape, a[2]);
+```
+
+which results in `union(union(a[0], a[1]),a[2])`
+
+Now we can turn this into a function to make it more reusable as follows:
+
+```javascript
+function unionAll (a) {
+  var shape = a[0];
+  for (var i = 0; i < a.length; i = i + 1) {
+    shape = union(shape, a[i]);
+  }
+  return shape;
+}
+var shapes = [cube(4), sphere(5), cylinder({r: 3, h: 6])];
+var shape = unionAll(shapes);
+```
 
 # Homework
 * write a skyscraper function
