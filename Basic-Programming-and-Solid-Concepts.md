@@ -14,46 +14,21 @@ define function main () {
 * values  -- nouns of language
   * numbers -- `1` and `1.5` 
   * booleans -- `true` and `false`
-  * vectors -- `[1, 2, 3]`
+  * arrays -- `[1, 2, 3]`
   * objects -- `{size: 1, center: true}`
-* variables     -- bound to some value
-* primitives    -- do some action on object
-  * verbs of language
+* variables     -- name values
+  * defined -- `var a = 1`
+  * evaluated -- `a`
+  * reassigned -- `a = 2`
+* primitives    -- verbs of language
+  * do some action on objects -- `1 + 2`
 * calls         -- invoke primitive on object
   * dot          -- `square.translate([1, 0, 0])`  == do translate on square
   * straight     -- `square(1)` == construct square of size 1
 
-# 3D Basics
-
-* axes          -- one of xyz
-* coordinates   -- all axes
-* points        -- place in space
-  * `[x y z]`
-* dimensions    -- sizes of xyz
-  * 2d vs 3d
-* vector        -- direction and magnitude
-  * from `[0, 0, 0]`
-  * magnitude is length
-* basic shapes
-  * 2d
-    * rectangle   -- width x height
-    * circle      -- diameter
-  * 3d
-    * cube        -- `cube({ center: true })`
-    * sphere      -- `sphere({ center: true})`
-    * cylinder    -- `cylinder({ r: xy, h: z, center: true })`
-* transformations
-  * translate  -- `shape.translate([x, y, z])` -- move by vector
-  * scale      -- `shape.scale(fac)` or `shape.scale([x, y, z])` -- magnify either uniformly or by dimensions
-  * rotate     -- `shape.rotateX(degrees)` -- around an axis
-* basic operations
-  * union        -- `union(shape, ...)` -- like adding
-  * intersection -- `intersection(shape, ...)` -- in both shapes
-  * difference   -- `difference(shape, ...)` -- like subtracting or removing
-
 # OpenJSCad
 
-* [openjscad](www.openjscad.org)
+* Solid Geometry in JavaScript
 * setup
   * view in center
   * code on right -- `function main () { body ... }`
@@ -67,23 +42,36 @@ define function main () {
   * use mouse to spin and zoom
 * using VSCode use files and drag to bottom left corner of OpenJSCad page
 
-# Examples
+# 3D Basics
 
-* basic shapes
+* axes          -- one of x, y, or z
+* vectors       -- place in space
+  * `{x: 1, y: 2, z: 3}`
+  * direction from `{x: 0, y: 0, z: 0}`
+  * magnitude is length
+* dimensions    -- values for Xyz using an Array
+  * `[3, 4]`    -- 2D 
+  * `[4, 5, 8]` -- 3D
+* basic 3D shapes
+  * cube        -- `cube({ center: true })`
+  * sphere      -- `sphere({ center: true})`
+  * cylinder    -- `cylinder({ r: xy, h: z, center: true })`
 * transformations
-* set operations
+  * translate  -- `shape.translate([x, y, z])` -- move by vector
+  * scale      -- `shape.scale(fac)` or `shape.scale([x, y, z])` -- magnify either uniformly or by dimensions
+  * rotate     -- `shape.rotateX(degrees)` -- around an axis
+* basic operations
+  * union        -- `union(shape, ...)` -- like adding space
+  * intersection -- `intersection(shape, ...)` -- overlap of both shapes
+  * difference   -- `difference(shape, ...)` -- like subtracting or removing
 
 # Expressions
 
 * variables -- hold values and can be reassigned
   * define -- `var x`
+  * evaluate -- `x`
   * assign -- `x = 10`
   * define + assign -- `var x = 10`
-
-# Functions
-
-* define with `function name (parameters ...) { body ... }`
-* call with `name(arguments ...)`
 
 # Homework
 
