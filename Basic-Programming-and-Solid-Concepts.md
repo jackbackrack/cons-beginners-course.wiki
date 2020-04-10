@@ -11,20 +11,25 @@ define function main () {
 * words and syntax
   * letters form words
   * words form basic forms like expressions and statements
-* values  -- nouns of language
-  * numbers -- `1` and `1.5` 
-  * booleans -- `true` and `false`
-  * arrays -- `[1, 2, 3]`
-  * objects -- `{size: 1, center: true}`
-* variables     -- name values
-  * defined -- `var a = 1`
-  * evaluated -- `a`
-  * reassigned -- `a = 2`
-* primitives    -- verbs of language
-  * do some action on objects -- `1 + 2`
-* calls         -- invoke primitive on object
-  * dot          -- `square.translate([1, 0, 0])`  == do translate on square
-  * straight     -- `square(1)` == construct square of size 1
+* expressions
+  * values  -- nouns of language
+    * numbers -- `1` and `1.5` 
+    * booleans -- `true` and `false`
+    * arrays -- `[1, 2, 3]`
+    * objects -- `{size: 1, center: true}`
+  * variables     -- name values
+    * identifiers -- symbols that correspond to values
+    * evaluated -- `a`
+  * calls -- verbs of language
+    * operators -- `1 + 2` -- add one to two
+    * function calls -- `square(1)` -- construct square of size 1
+    * method calls -- `shape.translate([1, 0, 0])` -- translate shape one in `x`
+* statements
+  * variables
+    * definition -- `var a = 1`
+    * assignment -- `a = 2`
+  * return -- return value from current function
+  * functions -- define new verb for language
 
 # OpenJSCad
 
