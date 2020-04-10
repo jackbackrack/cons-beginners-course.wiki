@@ -18,6 +18,6 @@
 [loops]: https://github.com/jackbackrack/cons-beginners-course/wiki/Loops
 [functions]: https://github.com/jackbackrack/cons-beginners-course/wiki/Functions
 [objects]: https://github.com/jackbackrack/cons-beginners-course/wiki/Objects
-[measurements]: https://github.com/jackbackrack/cons-beginners-course/wiki/Measurement-and-Functions
+[measurements]: https://github.com/jackbackrack/cons-beginners-course/wiki/Measurements
 [accumulation]: https://github.com/jackbackrack/cons-beginners-course/wiki/Accumulation
 [collect]: https://github.com/jackbackrack/cons-beginners-course/wiki/Collect-Images-of-Cool-3D-Shapes
