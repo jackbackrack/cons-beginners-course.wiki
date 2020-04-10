@@ -1,4 +1,4 @@
-# Measurements
+# Bounds
 
 ![bounds of polygon](figs/bounds.png)
 
@@ -13,6 +13,8 @@ var lo = b[0];
 var hi = b[1];
 ```
 where lo is the point that has the smallest x, y, and z values and hi has the largest values.
+
+# Dimensions
 
 We can calculate dimensions by subtracting the highest from the lowest point, and create a square with the same size:
 
