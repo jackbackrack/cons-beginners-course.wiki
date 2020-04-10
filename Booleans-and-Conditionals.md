@@ -6,15 +6,16 @@
 # Relations
 * simple operators that return `true` or `false`
 * simplest relations is equal
-  * `1 == 1` or `a == b`
+  * `1 === 1` or `a === b`
 * more interesting relations are `<` or `>` 
   * `1 < 2` or `a < b`
-* compound relations are `<=` and `>=`
-  * `1 <= 2` or `a <= b`
+* compound relations are `!==`, `<=` and `>=`
+  * `1 !== 2` -- which means not equal
+  * `1 <= 2` or `a <= b` -- which means less than or equal
 
 # Logical Combiners
 * like `and` and `or` and `not`
-* allow you to combine to form larger boolean expresions
+* allow you to combine to form larger boolean expressions
   * `i < 10 and i > 5`
 
 # More complex boolean expressions
