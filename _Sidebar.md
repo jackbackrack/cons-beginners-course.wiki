@@ -1,6 +1,7 @@
 * [Home][home]
 * [Setup][setup]
 * [Basics][basics]
+* [Variables][variables]
 * [Booleans][booleans]
 * [Arrays][arrays]
 * [Loops][loops]
@@ -13,6 +14,7 @@
 [home]: https://github.com/jackbackrack/cons-beginners-course/wiki/Home
 [setup]: https://github.com/jackbackrack/cons-beginners-course/wiki/Setup
 [basics]: https://github.com/jackbackrack/cons-beginners-course/wiki/Basic-Programming-and-Solid-Concepts
+[variables]: https://github.com/jackbackrack/cons-beginners-course/wiki/Variables
 [booleans]: https://github.com/jackbackrack/cons-beginners-course/wiki/Booleans-and-Conditionals
 [arrays]: https://github.com/jackbackrack/cons-beginners-course/wiki/Arrays
 [loops]: https://github.com/jackbackrack/cons-beginners-course/wiki/Loops
