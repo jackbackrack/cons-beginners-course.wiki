@@ -26,11 +26,24 @@ var hi = b[1];
 var dims = hi.minus(lo);
 return square({ center: true }).scale([dims.x, dims.y]);
 ```
+# Centering
+
+It's much easier to work with shapes when they are centered to start with.  We showed how we can get the bounds as lo and hi points and how we can compute their dimensions by subtracting them from each other.  If shapes are centered then the lo point is the negative of the hi point and the dimensions are two times the magnitude of the hi point.  It turns out that we can center shapes as follows:
+
+```javascript
+center(true, shape)
+```
+
+where the first argument is true if we want to center all dimensions and an array of booleans if we want to center only certain dimensions.  For example, we can center in only x with:
+
+```javascript
+center([true, false, false], shape)
+```
 
 # homework
 
 * write a dims function that computes the dimensions of a given shape
-* write center that can translate a shape so that it is center
+* write your own center function that can translate a shape so that it is centered
 * rewrite holes in corners to use measurements to calculate corner positions
   * take hole diameter as parameter
   * take offset as parameter which is distance between hole and sides
