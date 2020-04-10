@@ -3,6 +3,7 @@
 * [Basics][basics]
 * [Booleans][booleans]
 * [Arrays][arrays]
+* [Loops][loops]
 * [Functions][functions]
 * [Objects][objects]
 * [Measurements][measurements]
