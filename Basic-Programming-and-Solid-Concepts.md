@@ -72,12 +72,6 @@ define function main () {
 
 # Expressions
 
-* variables -- hold values and can be reassigned
-  * define -- `var x`
-  * evaluate -- `x`
-  * assign -- `x = 10`
-  * define + assign -- `var x = 10`
-
 # Homework
 
 * create a file for each item using VSCode and save
