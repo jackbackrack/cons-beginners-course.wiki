@@ -1,4 +1,3 @@
-# Contents
 * [Home][home]
 * [Setup][setup]
 * [Basics][basics]
