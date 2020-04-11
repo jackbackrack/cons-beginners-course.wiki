@@ -2,6 +2,7 @@
 * [Setup][setup]
 * [Basics][basics]
 * [Variables][variables]
+* [2D Shapes][shapes2]
 * [Booleans][booleans]
 * [Arrays][arrays]
 * [Loops][loops]
@@ -15,6 +16,7 @@
 [setup]: https://github.com/jackbackrack/cons-beginners-course/wiki/Setup
 [basics]: https://github.com/jackbackrack/cons-beginners-course/wiki/Basic-Programming-and-Solid-Concepts
 [variables]: https://github.com/jackbackrack/cons-beginners-course/wiki/Variables
+[shapes2]: https://github.com/jackbackrack/cons-beginners-course/wiki/2D-shapes-and-Extrusions
 [booleans]: https://github.com/jackbackrack/cons-beginners-course/wiki/Booleans-and-Conditionals
 [arrays]: https://github.com/jackbackrack/cons-beginners-course/wiki/Arrays
 [loops]: https://github.com/jackbackrack/cons-beginners-course/wiki/Loops
