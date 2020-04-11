@@ -35,24 +35,26 @@
   * can also pick off other cases with `else if`
 
 ```javascript
+var x = 33.0;
 if (x < 0) {
-  ...
+  return cube({ center: true }).scale(2);
 } else if (x > 0) {
-  ...
+  return sphere({ center: true }).scale(4);
 } else {
-  ...
+  return cylinder({ center: true }).scale(8);
 }
 ```
 
 here's a series of `if` and `else if` statements picking off values:
 
 ```javascript
-if (x == 0) {
-  ...
-} else if (x == 1) {
-  ...
-} else if (x == -1) {
-  ...
+var c = 1;
+if (c == 0) {
+  return cube({ center: true }).scale(2);
+} else if (c == 1) {
+  return sphere({ center: true }).scale(4);
+} else if (c == -1) {
+  return cylinder({ center: true }).scale(8);
 }
 ```
 
