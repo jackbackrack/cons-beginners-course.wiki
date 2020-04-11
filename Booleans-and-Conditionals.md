@@ -60,3 +60,4 @@ if (c == 0) {
 
 # Homework
 * create a variable named `a` that holds a value and use it to choose between a cube and a sphere using an `if` statement
+* create two variables named `a` and `b` that hold boolean values and use them with an `and` expression to choose between a cube and a sphere using an `if` statement
