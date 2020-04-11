@@ -96,7 +96,7 @@ which is like doing all combinations of x and y as follows:
 We can use the loop variable to drive the construction of shapes:
 
 ```javascript
-var hole = cylinder(...);
+var hole = cylinder({ center: true });
 var holes = [];
 for (var x = -1; x <= 1; x = x + 2) {
   holes.push(hole.translate([x,0,0]));
@@ -107,10 +107,11 @@ return union(holes);
 We can use the loop variable `i` to specify the size and x translation of the shape as follows:
 
 ```javascript
-var n = 3;
-var shapes = [];
+const n = 3;
+const shapes = [];
+const c = cube({ center: true });
 for (var i = 0; i < n; i = i + 1) {
-  shapes.push(cube({size: i + 1, center: true}).translate([i * 2,0,0])); 
+  shapes.push(c.scale(i + 1).translate([i * 2,0,0])); 
 }
 return union(shapes);
 ```
@@ -118,11 +119,12 @@ return union(shapes);
 We can split out the computation for x as and use a more descriptive name for `n`:
 
 ```javascript
-var numShapes = 3;
-var shapes = [];
+const numShapes = 3;
+const shapes = [];
+const c = cube({ center: true });
 for (var i = 0; i < numShapes; i = i + 1) {
   var x = i * 2;
-  shapes.push(cube({size: i + 1, center: true}).translate([x,0,0])); 
+  shapes.push(c.scale(i + 1).translate([x,0,0])); 
 }
 return union(shapes);
 ```
@@ -130,13 +132,13 @@ return union(shapes);
 We can put an if statement inside loop to drive conditional execution of the loop body:
 
 ```javascript
-var numShapes = 3;
-var shapes = [];
+const numShapes = 3;
+const shapes = [];
+const c = cube({ center: true });
 for (var i = 0; i < numShapes; i = i + 1) {
   var x;
   if (i == 1) { x = i * 2; } else { x = i; }
-  var shape = cube({size: i + 1, center: true}).translate([x,0,0]);
-  shapes.push(shape); 
+  shapes.push(c.scale(i + 1).translate([x,0,0]));
 }
 return union(shapes);
 ```
