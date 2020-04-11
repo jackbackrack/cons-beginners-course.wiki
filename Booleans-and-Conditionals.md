@@ -59,4 +59,4 @@ if (c == 0) {
 ```
 
 # Homework
-* write variable named `a` that holds a value and use it to choose between a cube and a sphere using a `if` statement
+* create a variable named `a` that holds a value and use it to choose between a cube and a sphere using an `if` statement
