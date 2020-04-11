@@ -5,14 +5,16 @@ Loop allow you to execute code repeatedly.  The while form executes a code block
 
 * while -- `while (condition) { statement; ... }`
 
-For example, you can do `n` pushups using a while loop as follows:
+For example, you can collect `n` cubes using a while loop as follows:
 
 ```javascript
 var i = 0;
+const cubes = [];
 while (i < n) {
-  pushUp();
+  cubes.push(cube({ center: true }));
   i = i + 1;
 }
+return union(cubes);
 ```
 
 where you have a variable `i` that is checked to see if it is less than `n` and if so the code block is executed along with incrementing `i`.
@@ -20,11 +22,12 @@ This style of loop can be abbreviated with a `for` loop as follows:
 
 ```javascript
 var i = 0;
+const cubes = [];
 if (i < n) {
-  pushUp();
+  cubes.push(cube({ center: true });
   i = i + 1;
   if (i < n) {
-    pushUp();
+    cubes.push(cube({ center: true });
     i = i + 1;
     ...
   }
@@ -34,52 +37,50 @@ if (i < n) {
 We can write this type of while loop more succinctly using a for loop:
 
 ```javascript
+const cubes = [];
 for (var i = 0; i < n; i = i + 1) { 
-  ... 
+  cubes.push(cube({ center: true });
 }
+return union(cubes);
 ```
 
 where in the body `i` is bound to its value `0, 1, ..., n - 1`
 
-Give me `n` pushups using a for loop:
+Say we want to place holes at `-1` and `1`:
 
 ```javascript
-for (var i = 0; i < n; i = i + 1) {
-  pushUp();
-}
-```
-
-Say we want to place screws at `-1` and `1`:
-
-```javascript
-var screw = cylinder({ r: 1, h: 4, center: true });
-var a = screw.translate([-1, 0, 0]);
-var b = screw.translate([ 1, 0, 0]);
+const hole = cylinder({ r: 1, h: 4, center: true });
+const a = hole.translate([-1, 0, 0]);
+const b = hole.translate([ 1, 0, 0]);
 ```
 
 we could do this with the following for loop:
 
 ```javascript
+const hole = cylinder({ r: 1, h: 4, center: true });
+const holes = [];
 for (var x = -1; x <= 1; x = x + 2) {
-  var s = screw.translate([x, 0, 0]);
+  holes.push(hole.translate([x, 0, 0]));
 }
 ```
 
 in order to screw in the corners:
 
 ```javascript
-var s00 = screw.translate([-1, -1, 0]);
-var s01 = screw.translate([-1,  1, 0]);
-var s10 = screw.translate([ 1, -1, 0]);
-var s11 = screw.translate([ 1,  1, 0]);
+const h00 = hole.translate([-1, -1, 0]);
+const h01 = hole.translate([-1,  1, 0]);
+const h10 = hole.translate([ 1, -1, 0]);
+const h11 = hole.translate([ 1,  1, 0]);
 ```
 
 we need a nested loop for x and y:
 
 ```javascript
+const hole = cylinder({ r: 1, h: 4, center: true });
+const holes = [];
 for (var x = -1; x <= 1; x = x + 2) {
   for (var y = -1; y <= 1; y = y + 2) {
-    var s = screw.translate([x, y, 0]);
+    holes.push(hole.translate([x, y, 0]));
   }
 }
 ```
@@ -90,7 +91,9 @@ which is like doing all combinations of x and y as follows:
 [-1,1] x [-1,1]
 ```
 
-## Create array of holes:
+## Loop Variables
+
+We can use the loop variable to drive the construction of shapes:
 
 ```javascript
 var hole = cylinder(...);
@@ -101,7 +104,7 @@ for (var x = -1; x <= 1; x = x + 2) {
 return union(holes);
 ```
 
-Use a more descriptive name for number of shapes:
+We can use the loop variable `i` to specify the size and x translation of the shape as follows:
 
 ```javascript
 var n = 3;
@@ -112,7 +115,7 @@ for (var i = 0; i < n; i = i + 1) {
 return union(shapes);
 ```
 
-Split out x:
+We can split out the computation for x as and use a more descriptive name for `n`:
 
 ```javascript
 var numShapes = 3;
@@ -123,7 +126,8 @@ for (var i = 0; i < numShapes; i = i + 1) {
 }
 return union(shapes);
 ```
-If statement inside loop:
+
+We can put an if statement inside loop to drive conditional execution of the loop body:
 
 ```javascript
 var numShapes = 3;
