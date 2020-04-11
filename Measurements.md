@@ -51,4 +51,3 @@ center([true, false, false], shape)
   * stacks the shape arguments on top of each other in `Z` using their bounds
 * rewrite 3D house in terms of `stackZ`
   * stack a roof over a cube
-* write a `stackAllZ` that `stackZ`'s an array of shapes 
