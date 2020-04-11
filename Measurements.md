@@ -7,10 +7,10 @@
 * it is returned as an array of two vectors
 
 ```javascript
-var s = square({ center: true }).scale(10);
-var b = s.getBounds();
-var lo = b[0];
-var hi = b[1];
+const s = square({ center: true }).scale(10);
+const b = s.getBounds();
+const lo = b[0];
+const hi = b[1];
 ```
 where lo is the point that has the smallest x, y, and z values and hi has the largest values.
 
@@ -19,11 +19,11 @@ where lo is the point that has the smallest x, y, and z values and hi has the la
 We can calculate dimensions by subtracting the highest from the lowest point, and create a square with the same size:
 
 ```javascript
-var s = square({ center: true }).scale(10);
-var b = s.getBounds();
-var lo = b[0];
-var hi = b[1];
-var dims = hi.minus(lo);
+const s = square({ center: true }).scale(10);
+const b = s.getBounds();
+const lo = b[0];
+const hi = b[1];
+const dims = hi.minus(lo);
 return square({ center: true }).scale([dims.x, dims.y]);
 ```
 # Centering
@@ -42,12 +42,12 @@ center([true, false, false], shape)
 
 # homework
 
-* write a dims function that computes the dimensions of a given shape
-* write your own center function that can translate a shape so that it is centered
-* rewrite holes in corners to use measurements to calculate corner positions
-  * take hole diameter as parameter
-  * take offset as parameter which is distance between hole and sides
-* write stackZ that takes two shapes as parameters 
-  * stacks the shape arguments on top of each other in Z using their bounds
-* rewrite 3D house in terms of stackZ
+* write a `dims` function that computes the dimensions of a given shape
+* write your own `center` function that can translate a shape so that it is centered
+* rewrite `cornerHoles` to use measurements to calculate corner positions
+  * take hole `diameter` as parameter
+  * take `offset` as parameter which is distance between hole and sides
+* write `stackZ` that takes two shapes as parameters 
+  * stacks the shape arguments on top of each other in `Z` using their bounds
+* rewrite 3D house in terms of `stackZ`
   * stack a roof over a cube
