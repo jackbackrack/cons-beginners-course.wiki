@@ -68,3 +68,5 @@ var shape = unionAll(shapes);
 * write a skyscraper function that 
   * takes shapes in an array
   * stacks them using `stackZ`
+* write a `stackAllZ` that `stackZ`'s an array of shapes 
+  * rewrite skyscraper in terms of it
