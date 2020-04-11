@@ -6,7 +6,7 @@
 for instance if you want to sum over all elements of an array using a for loop:
 
 ```javascript
-var a = [99, 77, 55];
+const a = [99, 77, 55];
 var sum = 0;
 for (var i = 0; i < a.length; i = i + 1) {
   sum = sum + a[i];
@@ -29,7 +29,7 @@ which results in `99 + 77 + 55`
 Suppose we only have a union that takes two arguments.  We can build a union that takes an array of shapes by repeatedly calling the binary union function.  For example:
 
 ```javascript
-var a = [cube(4), sphere(5), cylinder({r: 3, h: 6])];
+const a = [cube(4), sphere(5), cylinder({r: 3, h: 6])];
 var shape = a[0];
 for (var i = 0; i < a.length; i = i + 1) {
   shape = union(shape, a[i]);
@@ -56,7 +56,7 @@ function unionAll (a) {
   }
   return shape;
 }
-var shapes = [cube(4), sphere(5), cylinder({r: 3, h: 6])];
+const shapes = [cube(4), sphere(5), cylinder({r: 3, h: 6])];
 var shape = unionAll(shapes);
 ```
 
@@ -64,7 +64,7 @@ var shape = unionAll(shapes);
 * write a skyscraper function
   * builds building by stacking containers
   * takes a parameter of number of containers, dimensions and thickness of container
-  * use stackZ and a loop and a variable to incrementally stack containers
+  * use `stackZ` and a loop and a variable to incrementally stack containers
 * write a skyscraper function that 
   * takes shapes in an array
-  * stacks them using stackZ
+  * stacks them using `stackZ`
