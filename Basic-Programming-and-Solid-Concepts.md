@@ -64,8 +64,8 @@ define function main () {
 * transformations
   * translate  -- move by vector
     * `shape.translate([x, y, z])`
-  * scale      -- change size
-    * `shape.scale(fac)` or `shape.scale([x, y, z])` -- magnify either uniformly or by dimensions
+  * scale      -- change size either uniformly or by dimensions
+    * `shape.scale(fac)` or `shape.scale([x, y, z])` 
   * rotate     -- rotate around an axis
     * `shape.rotateX(degrees)`
 * basic operations
