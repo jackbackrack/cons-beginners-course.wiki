@@ -33,5 +33,7 @@ return s.translate([1, 0, 0]);
 * use a variable as a prototype
 * use a variable named `x` to keep track of current x position
   * start with `x` at zero
-  * use assignment to x to increment it's value
+  * use assignment to x to increment its value
   * produce three copies of a cube at successive x positions
+* create a box of dimensions 6x6x6 with thickness 1 using a single 6x6x1 board
+  * use rotation and translation of that single board
