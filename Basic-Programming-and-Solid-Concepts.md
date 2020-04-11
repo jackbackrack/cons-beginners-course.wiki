@@ -62,9 +62,12 @@ define function main () {
   * sphere      -- `sphere({ center: true})`
   * cylinder    -- `cylinder({ r: xy, h: z, center: true })`
 * transformations
-  * translate  -- `shape.translate([x, y, z])` -- move by vector
-  * scale      -- `shape.scale(fac)` or `shape.scale([x, y, z])` -- magnify either uniformly or by dimensions
-  * rotate     -- `shape.rotateX(degrees)` -- around an axis
+  * translate  -- move by vector
+    * `shape.translate([x, y, z])`
+  * scale      -- change size
+    * `shape.scale(fac)` or `shape.scale([x, y, z])` -- magnify either uniformly or by dimensions
+  * rotate     -- rotate around an axis
+    * `shape.rotateX(degrees)`
 * basic operations
   * union        -- `union(shape, ...)` -- like adding space
   * intersection -- `intersection(shape, ...)` -- overlap of both shapes
