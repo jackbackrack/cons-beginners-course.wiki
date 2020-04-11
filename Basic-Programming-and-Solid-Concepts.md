@@ -73,6 +73,23 @@ define function main () {
   * intersection -- `intersection(shape, ...)` -- overlap of both shapes
   * difference   -- `difference(shape, ...)` -- like subtracting or removing
 
+Here are a series of simple examples that can be cut and pasted into the body of the main function.  In other words, replace all the statements between the curly braces in the main function with the following code to try out.  The first example is just creating a simple `1x1x1` centered cube.  
+
+```javascript
+return cube({ center: true });
+```
+We center our objects to make it easier to transform them.  We can now make the cube bigger by scaling it by 2 in x, 4 in y, and 8 in z dimensions:
+
+```javascript
+return cube({ center: true }).scale([2, 4, 8]);
+```
+
+We can now translate that cuboid one in the x direction using:
+
+```javascript
+return cube({ center: true }).scale([2, 4, 8]).translate([1, 0, 0]);
+```
+
 # Homework
 
 * create a file for each item using VSCode and save
@@ -80,9 +97,8 @@ define function main () {
 * hollow box of dimensions 8x x 8y x 8z x 2t where t = thickness
   * using difference
   * using 6 different pieces
-  * using one piece transformed six ways
 * hollow box of dimensions 8x x 16y x 4z x 1t where t = thickness
-  * using three pieces from workbench rotated and translated into place
+  * using three pieces translated into place
 * board with screw holes of diameter 1 removed at corners 2 from corner
   * using cylinder -- `cylinder({r: 1, h: 2, center: true})`
 * something of your own creation
