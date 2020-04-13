@@ -11,6 +11,7 @@
 * [Measurements][measurements]
 * [Accumulation][accumulation]
 * [Collect][collect]
+* [Debugging][debugging]
 
 [home]: https://github.com/jackbackrack/cons-beginners-course/wiki/Home
 [setup]: https://github.com/jackbackrack/cons-beginners-course/wiki/Setup
@@ -25,3 +26,4 @@
 [measurements]: https://github.com/jackbackrack/cons-beginners-course/wiki/Measurements
 [accumulation]: https://github.com/jackbackrack/cons-beginners-course/wiki/Accumulation
 [collect]: https://github.com/jackbackrack/cons-beginners-course/wiki/Collect-Images-of-Cool-3D-Shapes
+[debugging]:https://github.com/jackbackrack/cons-beginners-course/wiki/Debugging
