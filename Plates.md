@@ -74,8 +74,17 @@ function main () {
 }
 ```
 
+Now you can still write helper functions to make the interface more intuitive, but the underlying implementation is much simpler:
+
+```javascript
+function alignMinX (s1, s2) { return alignMinIdx(s1, s2, 0); }
+function alignMinY (s1, s2) { return alignMinIdx(s1, s2, 1); }
+function alignMinZ (s1, s2) { return alignMinIdx(s1, s2, 2); }
+```
+
 # Homework
-* create alignMaxIdx
+* create `alignMaxIdx`
 * make a 4x4x4x1 cube box with one 4x4x1 piece and alignment
-* create alignMinIdx which takes an array of shapes
-* could you generalize alignIdx to handle both min and max?
+* make thickness `t` a `const` and set it to something other than `1`
+* create `alignMinIdx` which takes and returns an array of shapes
+* could you generalize `alignMinIdx` and `alignMaxIdx` to handle both min and max?
