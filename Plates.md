@@ -1,13 +1,11 @@
-* Creating Plates and Constructions out of Plates
-
-We create plates in the xy plane:
+We introduce a methodology for construction shapes manufacturable out of plates such as metal plates or plywood. We start by creating a rectangular plate in the xy plane:
 
 ```javascript
 const p = cube({ center: true }).scale([4, 8, 1]);
 return p;
 ```
 
-We rotate plates into correct planes:
+From there we can rotate the plates into correct planes:
 
 ```javascript
 const p1 = cube({ center: true }).scale([4, 8, 1]);
