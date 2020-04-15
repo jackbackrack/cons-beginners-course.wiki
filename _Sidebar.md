@@ -12,6 +12,7 @@
 * [Accumulation][accumulation]
 * [Collect][collect]
 * [Debugging][debugging]
+* [Plates][plates]
 
 [home]: https://github.com/jackbackrack/cons-beginners-course/wiki/Home
 [setup]: https://github.com/jackbackrack/cons-beginners-course/wiki/Setup
@@ -27,3 +28,5 @@
 [accumulation]: https://github.com/jackbackrack/cons-beginners-course/wiki/Accumulation
 [collect]: https://github.com/jackbackrack/cons-beginners-course/wiki/Collect-Images-of-Cool-3D-Shapes
 [debugging]:https://github.com/jackbackrack/cons-beginners-course/wiki/Debugging
+[plates]:https://github.com/jackbackrack/cons-beginners-course/wiki/Plates
+
