@@ -17,17 +17,13 @@ return [p1, p2];
 function alignMinZ (s1, s2) {
   const b1 = s1.getBounds();
   const b2 = s2.getBounds();
-  const del12 = b1[0].z - b2[0].z;
-  if (del12 < 0.0) {
-    return [s1, s2.translate([0, 0, del12])];
-  } else {
-    return [s1.translate([0, 0, -1.0 * del12]), b2];
-  }
+  const del21 = b2[0].z - b1[0].z;
+  return s1.translate([0, 0, del21]);
 }  
 function main () {
   const p1 = cube({ center: true }).scale([4, 8, 1]);
   const p2 = cube({ center: true }).scale([4, 8, 1]).rotateX(90);
-  return alignMinZ(p1, p2);
+  return [p1, alignMinZ(p2, p1)];
 }  
 ```
 
@@ -63,16 +59,16 @@ function vecToArray (v) {
 function alignMinIdx (s1, s2, idx) {
   const b1 = s1.getBounds();
   const b2 = s2.getBounds();
-  const del12 = getVecIdx(b1[0], idx) - getVecIdx(b2[0], idx);
+  const del21 = getVecIdx(b2[0], idx) - getVecIdx(b1[0], idx);
   const v0 = {x: 0, y: 0, z: 0};
-  const vdel12 = setVecIdx(v0, idx, del12);
-  return s2.translate(vecToArray(vdel12));
+  const vdel21 = setVecIdx(v0, idx, del21);
+  return s1.translate(vecToArray(vdel21));
 }  
 
 function main () {
   const p1 = cube({ center: true }).scale([4, 8, 1]);
   const p2 = cube({ center: true }).scale([4, 8, 1]).rotateX(90);
-  return [p1, alignMinIdx(p1, p2, 2)];
+  return [p1, alignMinIdx(p2, p1, 2)];
 }
 ```
 
