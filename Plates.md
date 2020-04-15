@@ -15,7 +15,7 @@ const p2 = cube({ center: true }).scale([4, 8, 1]).rotateX(90);
 return [p1, p2];
 ```
 
-* Alignment of plates 
+Now we've seen how to stack shapes but another important shape composition function is alignment.  For instance, we can align the minimum Z value of one shape to be the same as the other:
 
 ```javascript
 function alignMinZ (s1, s2) {
@@ -31,11 +31,7 @@ function main () {
 }  
 ```
 
-* Generalization
-
-You could write `alignMinX`, `alignMinY`, and `alignMinZ` but we can do it all with one function.
-
-  * introduce indexing vector operations
+You could write `alignMinX`, `alignMinY`, and `alignMinZ` but we can do it all with one function.  In order to do this we need to introduce vector indexing operations that allow you to pick off vector elements by index:
 
 ```javascript
 function setVecIdx (v, idx, n) {
