@@ -1,9 +1,13 @@
 * Creating Plates and Constructions out of Plates
 
+We create plates in the xy plane:
+
 ```javascript
 const p = cube({ center: true }).scale([4, 8, 1]);
 return p;
 ```
+
+We rotate plates into correct planes:
 
 ```javascript
 const p1 = cube({ center: true }).scale([4, 8, 1]);
@@ -28,6 +32,8 @@ function main () {
 ```
 
 * Generalization
+
+You could write `alignMinX`, `alignMinY`, and `alignMinZ` but we can do it all with one function.
 
   * introduce indexing vector operations
 
@@ -76,3 +82,4 @@ function main () {
 * create alignMaxIdx
 * make a 4x4x4x1 cube box with one 4x4x1 piece and alignment
 * create alignMinIdx which takes an array of shapes
+* could you generalize alignIdx to handle both min and max?
